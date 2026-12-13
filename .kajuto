@@ -1,0 +1,33 @@
+{
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/CefSwift",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/CefSwift",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#4A90D9",
+    "ai_note" : "Das Projekt wurde erst vor Kurzem bearbeitet und hat mit Launcher, Browser und Gallery bereits drei lauffähige Beispiel-Apps, dazu eine klare README. Der Wiedereinstieg fällt damit leicht.",
+    "ai_suggestion" : "Den letzten Checkpoint (Codec-Build-Tooling) lokal prüfen: Examples\/Launcher mit dem SwiftPM-Befehl `cef bundle --product Launcher` bauen, die .app starten und die Hosting-Modi kurz durchklicken. Danach festhalten, ob der Checkpoint vollständig ist oder das geparkte Moinsen-Experiment noch Reste hinterlässt.",
+    "effort_to_complete" : 45,
+    "impact" : 70,
+    "overall_gem_score" : 72,
+    "progress" : 60,
+    "re_entry_action" : "Examples\/Launcher mit `cef bundle --product Launcher` lokal bauen, starten und prüfen, ob der letzte Checkpoint den Build nicht bricht.",
+    "re_entry_effort" : "~1h",
+    "re_entry_why" : "Ein echter lokaler Lauf zeigt sofort, ob der geparkte Stand funktioniert, und ist der sicherste Einstieg ohne neue Festlegungen.",
+    "recency" : 95,
+    "resumption_ease" : 85,
+    "vision" : "Ein kleines, sauberes Swift-Paket, mit dem SwiftUI-Apps auf macOS echtes Chromium einbinden können, ohne Xcode."
+  },
+  "scoring" : {
+    "ai_note" : "Das Projekt wurde erst vor Kurzem bearbeitet und hat mit Launcher, Browser und Gallery bereits drei lauffähige Beispiel-Apps, dazu eine klare README. Der Wiedereinstieg fällt damit leicht.",
+    "ai_suggestion" : "Den letzten Checkpoint (Codec-Build-Tooling) lokal prüfen: Examples\/Launcher mit dem SwiftPM-Befehl `cef bundle --product Launcher` bauen, die .app starten und die Hosting-Modi kurz durchklicken. Danach festhalten, ob der Checkpoint vollständig ist oder das geparkte Moinsen-Experiment noch Reste hinterlässt.",
+    "effort_to_complete" : 45,
+    "impact" : 70,
+    "overall_gem_score" : 72,
+    "progress" : 60,
+    "recency" : 95
+  }
+}
